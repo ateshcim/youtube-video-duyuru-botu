@@ -1,11 +1,8 @@
-# youtube-video-duyuru-botu
-Youtube Video Yüklediğinizde Otomatik Olarak Discord'a Duyuru Gönderir
-
-Satın Alım İçin Yada Detaylı Bİlgi İçin Discord : https://discord.gg/kYVNmcrWYm
-
 # YouTube Log Bot (`discord.js`)
 
 Belirtilen bir YouTube kanalının açık RSS beslemesini (`videos.xml`) düzenli olarak kontrol eden ve yeni bir video paylaşıldığında ayarlanan Discord metin kanalına Embed log gönderen bağımsız `discord.js` botudur.
+
+Satın Alım İçin Yada Detaylı Bİlgi İçin Discord : https://discord.gg/kYVNmcrWYm
 
 ## Özellikler
 
